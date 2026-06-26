@@ -1,0 +1,304 @@
+[{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a9"
+  },
+  "product_id": "PRO-000001",
+  "product_name": "ASUS Vivobook 14",
+  "category_id": "CAT-001",
+  "category_name": "Laptop",
+  "supplier_id": "SUP-000001",
+  "price": 8660162,
+  "stock": 162,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585aa"
+  },
+  "product_id": "PRO-000002",
+  "product_name": "ASUS Zenbook 14",
+  "category_id": "CAT-001",
+  "category_name": "Laptop",
+  "supplier_id": "SUP-000001",
+  "price": 16986848,
+  "stock": 119,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585ab"
+  },
+  "product_id": "PRO-000003",
+  "product_name": "ASUS TUF Gaming A15",
+  "category_id": "CAT-001",
+  "category_name": "Laptop",
+  "supplier_id": "SUP-000001",
+  "price": 21924263,
+  "stock": 56,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585ac"
+  },
+  "product_id": "PRO-000004",
+  "product_name": "ASUS ROG Zephyrus G14",
+  "category_id": "CAT-001",
+  "category_name": "Laptop",
+  "supplier_id": "SUP-000001",
+  "price": 23261157,
+  "stock": 208,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585ad"
+  },
+  "product_id": "PRO-000005",
+  "product_name": "Lenovo IdeaPad Slim 3",
+  "category_id": "CAT-001",
+  "category_name": "Laptop",
+  "supplier_id": "SUP-000002",
+  "price": 8598467,
+  "stock": 206,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585ae"
+  },
+  "product_id": "PRO-000006",
+  "product_name": "Lenovo ThinkPad E14",
+  "category_id": "CAT-001",
+  "category_name": "Laptop",
+  "supplier_id": "SUP-000002",
+  "price": 14763828,
+  "stock": 205,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585af"
+  },
+  "product_id": "PRO-000007",
+  "product_name": "Lenovo LOQ 15",
+  "category_id": "CAT-001",
+  "category_name": "Laptop",
+  "supplier_id": "SUP-000002",
+  "price": 18127756,
+  "stock": 72,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585b0"
+  },
+  "product_id": "PRO-000008",
+  "product_name": "Samsung Galaxy S25",
+  "category_id": "CAT-002",
+  "category_name": "Smartphone",
+  "supplier_id": "SUP-000006",
+  "price": 13820792,
+  "stock": 86,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585b1"
+  },
+  "product_id": "PRO-000009",
+  "product_name": "Samsung Galaxy A56",
+  "category_id": "CAT-002",
+  "category_name": "Smartphone",
+  "supplier_id": "SUP-000006",
+  "price": 6104871,
+  "stock": 76,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585b2"
+  },
+  "product_id": "PRO-000010",
+  "product_name": "Samsung Galaxy Z Flip",
+  "category_id": "CAT-002",
+  "category_name": "Smartphone",
+  "supplier_id": "SUP-000006",
+  "price": 17441515,
+  "stock": 150,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585b3"
+  },
+  "product_id": "PRO-000011",
+  "product_name": "Logitech G102",
+  "category_id": "CAT-004",
+  "category_name": "Accessories",
+  "supplier_id": "SUP-000010",
+  "price": 342965,
+  "stock": 159,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585b4"
+  },
+  "product_id": "PRO-000012",
+  "product_name": "Logitech G502",
+  "category_id": "CAT-004",
+  "category_name": "Accessories",
+  "supplier_id": "SUP-000010",
+  "price": 780144,
+  "stock": 61,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.400Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585b5"
+  },
+  "product_id": "PRO-000013",
+  "product_name": "Logitech MX Master 3S",
+  "category_id": "CAT-004",
+  "category_name": "Accessories",
+  "supplier_id": "SUP-000010",
+  "price": 1688026,
+  "stock": 196,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.401Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.401Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585b6"
+  },
+  "product_id": "PRO-000014",
+  "product_name": "Wardah UV Shield",
+  "category_id": "CAT-006",
+  "category_name": "Beauty",
+  "supplier_id": "SUP-000015",
+  "price": 55628,
+  "stock": 102,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.401Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.401Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585b7"
+  },
+  "product_id": "PRO-000015",
+  "product_name": "Wardah Crystal Secret",
+  "category_id": "CAT-006",
+  "category_name": "Beauty",
+  "supplier_id": "SUP-000015",
+  "price": 117904,
+  "stock": 75,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.401Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.401Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585b8"
+  },
+  "product_id": "PRO-000016",
+  "product_name": "Wardah Perfect Bright",
+  "category_id": "CAT-006",
+  "category_name": "Beauty",
+  "supplier_id": "SUP-000015",
+  "price": 70990,
+  "stock": 34,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.401Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.401Z"
+  }
+}]

@@ -1,0 +1,420 @@
+[{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58577"
+  },
+  "category_id": "CAT-001",
+  "category_name": "Laptop",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.349Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.349Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58578"
+  },
+  "category_id": "CAT-002",
+  "category_name": "Smartphone",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58579"
+  },
+  "category_id": "CAT-003",
+  "category_name": "Gaming",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5857a"
+  },
+  "category_id": "CAT-004",
+  "category_name": "Accessories",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5857b"
+  },
+  "category_id": "CAT-005",
+  "category_name": "Fashion",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5857c"
+  },
+  "category_id": "CAT-006",
+  "category_name": "Beauty",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5857d"
+  },
+  "category_id": "CAT-007",
+  "category_name": "Books",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5857e"
+  },
+  "category_id": "CAT-008",
+  "category_name": "Sports",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5857f"
+  },
+  "category_id": "CAT-009",
+  "category_name": "Furniture",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58580"
+  },
+  "category_id": "CAT-010",
+  "category_name": "Kitchen",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58581"
+  },
+  "category_id": "CAT-011",
+  "category_name": "Food",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58582"
+  },
+  "category_id": "CAT-012",
+  "category_name": "Beverages",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58583"
+  },
+  "category_id": "CAT-013",
+  "category_name": "Health",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58584"
+  },
+  "category_id": "CAT-014",
+  "category_name": "Automotive",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58585"
+  },
+  "category_id": "CAT-015",
+  "category_name": "Baby",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58586"
+  },
+  "category_id": "CAT-016",
+  "category_name": "Pet",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58587"
+  },
+  "category_id": "CAT-017",
+  "category_name": "Music",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58588"
+  },
+  "category_id": "CAT-018",
+  "category_name": "Office",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58589"
+  },
+  "category_id": "CAT-019",
+  "category_name": "Garden",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5858a"
+  },
+  "category_id": "CAT-020",
+  "category_name": "Camera",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5858b"
+  },
+  "category_id": "CAT-021",
+  "category_name": "Computer",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5858c"
+  },
+  "category_id": "CAT-022",
+  "category_name": "Monitor",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5858d"
+  },
+  "category_id": "CAT-023",
+  "category_name": "Printer",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5858e"
+  },
+  "category_id": "CAT-024",
+  "category_name": "Storage",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5858f"
+  },
+  "category_id": "CAT-025",
+  "category_name": "Networking",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58590"
+  },
+  "category_id": "CAT-026",
+  "category_name": "Wearables",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58591"
+  },
+  "category_id": "CAT-027",
+  "category_name": "Shoes",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58592"
+  },
+  "category_id": "CAT-028",
+  "category_name": "Bags",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58593"
+  },
+  "category_id": "CAT-029",
+  "category_name": "Jewelry",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58594"
+  },
+  "category_id": "CAT-030",
+  "category_name": "Toys",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.350Z"
+  }
+}]

@@ -1,0 +1,320 @@
+[{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58595"
+  },
+  "supplier_id": "SUP-000001",
+  "supplier_name": "PT ASUS Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58596"
+  },
+  "supplier_id": "SUP-000002",
+  "supplier_name": "PT Lenovo Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58597"
+  },
+  "supplier_id": "SUP-000003",
+  "supplier_name": "PT Acer Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58598"
+  },
+  "supplier_id": "SUP-000004",
+  "supplier_name": "PT Dell Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd58599"
+  },
+  "supplier_id": "SUP-000005",
+  "supplier_name": "PT HP Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5859a"
+  },
+  "supplier_id": "SUP-000006",
+  "supplier_name": "PT Samsung Electronics",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5859b"
+  },
+  "supplier_id": "SUP-000007",
+  "supplier_name": "PT Xiaomi Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5859c"
+  },
+  "supplier_id": "SUP-000008",
+  "supplier_name": "PT OPPO Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5859d"
+  },
+  "supplier_id": "SUP-000009",
+  "supplier_name": "PT vivo Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5859e"
+  },
+  "supplier_id": "SUP-000010",
+  "supplier_name": "PT Logitech Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd5859f"
+  },
+  "supplier_id": "SUP-000011",
+  "supplier_name": "PT Razer Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a0"
+  },
+  "supplier_id": "SUP-000012",
+  "supplier_name": "PT HyperX Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a1"
+  },
+  "supplier_id": "SUP-000013",
+  "supplier_name": "PT Anker Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a2"
+  },
+  "supplier_id": "SUP-000014",
+  "supplier_name": "PT UGREEN Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a3"
+  },
+  "supplier_id": "SUP-000015",
+  "supplier_name": "PT Wardah Cosmetics",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a4"
+  },
+  "supplier_id": "SUP-000016",
+  "supplier_name": "PT Somethinc Beauty",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a5"
+  },
+  "supplier_id": "SUP-000017",
+  "supplier_name": "PT Skintific Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a6"
+  },
+  "supplier_id": "SUP-000018",
+  "supplier_name": "PT Erigo Apparel",
+  "city": "Bandung",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a7"
+  },
+  "supplier_id": "SUP-000019",
+  "supplier_name": "PT Eiger Adventure",
+  "city": "Bandung",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3ea6aa82b0bd0a7bd585a8"
+  },
+  "supplier_id": "SUP-000020",
+  "supplier_name": "PT Uniqlo Indonesia",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:19:54.366Z"
+  }
+}]
